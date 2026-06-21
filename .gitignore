@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# Whisper models (large — pre-download with download_models.py instead)
+models/
+
+# Private meeting data — never commit recordings/transcripts
+Recordings/
+
+# Local scratch audio
+*.wav
+*.mp3
+*.m4a
+*.flac
+
+# Claude Code local config
+.claude/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
